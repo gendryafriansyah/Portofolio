@@ -904,26 +904,26 @@ console.log('Script initialized. Generating slides...');
       period: '2026',
       badge: 'AIF-C01-English • bit.ly/4A7Qb83',
       badgeColor: COLORS.amber,
-      image: path.join(rootDir, 'public', 'credentials', 'aws-ai-practitioner.png'),
-      desc: 'Sertifikasi global AWS yang memvalidasi penguasaan Artificial Intelligence, Machine Learning, Generative AI, dan Responsible AI pada ekosistem AWS.'
+      image: path.join(rootDir, 'public', 'credentials', 'aws-ai-practitioner.jpg'),
+      desc: 'Completion Certificate AWS Training & Certification untuk Exam Prep Plan Overview: AWS Certified AI Practitioner (AIF-C01 - English).'
     },
     {
       title: 'ML Pipelines with Azure ML',
       org: 'Coursera • Azure ML Studio',
       period: '2026',
-      badge: 'Azure ML Studio • bit.ly/3VFU6tI',
+      badge: 'Coursera ID: FTRHGRAXEW6I',
       badgeColor: COLORS.cyanLight,
-      image: path.join(rootDir, 'public', 'credentials', 'coursera-azure-ml.png'),
-      desc: 'Sertifikasi perancangan pipeline Machine Learning end-to-end dengan Microsoft Azure ML Studio untuk pelatihan dan evaluasi model otomatis.'
+      image: path.join(rootDir, 'public', 'credentials', 'coursera-azure-ml.jpg'),
+      desc: 'Project Certificate resmi Coursera untuk penyelesaian Machine Learning Pipelines with Azure ML Studio (bit.ly/3VFU6tI).'
     },
     {
       title: 'Studi Independen (MSIB) AI',
-      org: 'Orbit Future Academy',
-      period: 'Sep – Des 2024',
-      badge: 'MSIB AI for Jobs • bit.ly/4zWBX9R',
+      org: 'Orbit Future Academy (Angkatan 7)',
+      period: '6 Sep – 31 Des 2024',
+      badge: 'OFA/2024-12/KM/AI4JOBS/16048',
       badgeColor: COLORS.emeraldLight,
-      image: path.join(rootDir, 'public', 'credentials', 'orbit-msib.png'),
-      desc: 'Program intensif Studi Independen Bersertifikat (4 bulan) yang mencakup AI Project Cycle, Machine Learning, Computer Vision, dan Capstone Project.'
+      image: path.join(rootDir, 'public', 'credentials', 'orbit-msib.jpg'),
+      desc: 'Sertifikat resmi MSIB Angkatan 7 program AI 4 Jobs di PT. Orbit Ventura Indonesia dengan total belajar 900 jam.'
     }
   ];
 
