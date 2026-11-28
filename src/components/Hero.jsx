@@ -44,10 +44,13 @@ export default function Hero() {
           {/* Education & MSIB Mini Badges */}
           <div className="flex flex-wrap gap-2 text-xs font-mono mb-8 max-w-xl">
             <span className="px-2.5 py-1 rounded-md bg-white dark:bg-[#14171D] border border-[#e5e7eb] dark:border-[#2E3238] text-[#374151] dark:text-[#9CA3AF]">
-              🎓 UMJ Teknik Informatika <span className="text-emerald-500 font-bold">(IPK 3.51)</span>
+              🎓 UMJ Informatika <span className="text-emerald-500 font-bold">(IPK 3.51)</span>
             </span>
             <span className="px-2.5 py-1 rounded-md bg-white dark:bg-[#14171D] border border-[#e5e7eb] dark:border-[#2E3238] text-[#374151] dark:text-[#9CA3AF]">
-              ⚡ Orbit Future Academy <span className="text-sky-400">(MSIB Batch)</span>
+              ⚡ Orbit MSIB <span className="text-sky-400">(AI for Jobs)</span>
+            </span>
+            <span className="px-2.5 py-1 rounded-md bg-white dark:bg-[#14171D] border border-[#e5e7eb] dark:border-[#2E3238] text-[#374151] dark:text-[#9CA3AF]">
+              ☁️ AWS Certified <span className="text-amber-400">(AI Practitioner)</span>
             </span>
           </div>
 
@@ -215,17 +218,17 @@ export default function Hero() {
                       <span className="text-sky-300">"candidate"</span>: <span className="text-[#9CA3AF]">"Mochammad Gendry Afriansyah"</span>,
                     </p>
                     <p>
+                      <span className="text-sky-300">"location"</span>: <span className="text-[#9CA3AF]">"Jakarta, Indonesia"</span>,
+                    </p>
+                    <p>
                       <span className="text-sky-300">"focus"</span>: [
-                      <span className="text-emerald-300">"Machine Learning"</span>, <span className="text-emerald-300">"Computer Vision"</span>, <span className="text-emerald-300">"Software Eng"</span>],
+                      <span className="text-emerald-300">"AI"</span>, <span className="text-emerald-300">"Data Science"</span>, <span className="text-emerald-300">"Computer Vision"</span>],
                     </p>
                     <p>
-                      <span className="text-sky-300">"education"</span>: <span className="text-[#9CA3AF]">"Universitas Muhammadiyah Jakarta"</span>,
+                      <span className="text-sky-300">"education"</span>: <span className="text-[#9CA3AF]">"UMJ (IPK 3.51 / 4.00)"</span>,
                     </p>
                     <p>
-                      <span className="text-sky-300">"gpa"</span>: <span className="text-emerald-400 font-bold">"3.51 / 4.00"</span>,
-                    </p>
-                    <p>
-                      <span className="text-sky-300">"program"</span>: <span className="text-[#9CA3AF]">"MSIB AI for Jobs (Orbit Future Academy)"</span>,
+                      <span className="text-sky-300">"certs"</span>: [<span className="text-amber-300">"AWS AI Practitioner"</span>, <span className="text-sky-300">"Azure ML"</span>, <span className="text-emerald-300">"MSIB"</span>],
                     </p>
                     <p>
                       <span className="text-sky-300">"status"</span>: <span className="text-emerald-300 font-semibold">"Ready for Deployment"</span>

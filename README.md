@@ -24,13 +24,14 @@
 
 ## 📌 Ringkasan Profil
 
-> **"Fresh graduate Teknik Informatika Universitas Muhammadiyah Jakarta yang berfokus pada bidang Artificial Intelligence dan Software Engineering."**
+> **"Lulusan S1 Teknik Informatika Universitas Muhammadiyah Jakarta (lulus Agustus 2026, IPK 3,51/4,00) dan alumni program MSIB Studi Independen Bersertifikat Artificial Intelligence for Jobs di Orbit Future Academy."**
 
-Berpengalaman dalam riset dan implementasi model **Machine Learning**, **Computer Vision**, serta integrasi perangkat lunak menggunakan **Python, TensorFlow/Keras, OpenCV, dan Java**. Terbiasa bekerja secara kolaboratif dalam merancang solusi cerdas mulai dari pengumpulan dataset, pra-pemrosesan citra, rekayasa fitur, hingga *on-device deployment* (inferensi lokal *offline* pada platform Android).
+Memiliki fokus di bidang **Artificial Intelligence**, **Data Science**, dan analisis data, dengan pengalaman proyek mencakup pengolahan data, pemodelan **Machine Learning** dan **Computer Vision**, evaluasi model, serta integrasi ke aplikasi Android dan web menggunakan **Python, TensorFlow, dan OpenCV**.
 
-- 🎓 **Pendidikan:** S1 Teknik Informatika, Universitas Muhammadiyah Jakarta (**IPK: 3.51 / 4.00**)
+- 📍 **Lokasi:** Jakarta, Indonesia
+- 🎓 **Pendidikan:** S1 Teknik Informatika, Universitas Muhammadiyah Jakarta (**IPK: 3,51 / 4,00**)
 - 🏛️ **Program Khusus:** Peserta Studi Independen Bersertifikat (MSIB) — *AI for Jobs* (Orbit Future Academy)
-- 🎯 **Fokus Keahlian:** Deep Learning (CNN), Facial Recognition (k-NN), On-Device Edge AI, Software Architecture & Web Development
+- 🌐 **Live Portfolio:** [portofolio-gendry.vercel.app](https://portofolio-gendry.vercel.app)
 
 ---
 
@@ -99,34 +100,34 @@ Berpengalaman dalam riset dan implementasi model **Machine Learning**, **Compute
 | :--- | :--- | :--- | :--- |
 | **Sep 2024 – Des 2024** | **Peserta Studi Independen Bersertifikat (Mitra MSIB)** | **Orbit Future Academy** — *Artificial Intelligence for Jobs* | Program intensif perancangan, implementasi, dan tata kelola solusi AI dengan metodologi *AI Project Cycle*. Mengembangkan model ML, Computer Vision, dan proyek akhir sistem presensi wajah. |
 | **Sep 2022 – Agu 2026** | **S1 Teknik Informatika (IPK: 3.51 / 4.00)** | **Universitas Muhammadiyah Jakarta** | Terlibat aktif dalam pembelajaran AI, Machine Learning, Computer Vision, dan Rekayasa Perangkat Lunak. Mengimplementasikan Python, Java, C/C++, TensorFlow, dan OpenCV. |
-| **2024** | **Software Engineering Lead** | **Proyek Pengabdian Masyarakat (UMJ)** | Memimpin pengembangan arsitektur game edukasi interaktif berbasis Python berorientasi OOP untuk pengenalan logika komputasi pemula. |
+| **2024** | **Project Manager** | **Proyek Pengabdian Masyarakat (UMJ)** | Memimpin pengembangan game edukasi sederhana menggunakan Python, mencakup perancangan logika aplikasi dan antarmuka pengguna untuk literasi digital. |
 
 ---
 
 ## 🛠️ Matriks Keahlian (Skills)
 
-### Hard Skills
-- **Artificial Intelligence & Deep Learning:** Machine Learning, Convolutional Neural Networks (CNN), Computer Vision, OpenCV, k-Nearest Neighbors (k-NN), Scikit-Learn, AI Project Cycle, Model Evaluation.
-- **Bahasa Pemrograman & Software Engineering:** Python, Java, JavaScript (ES6+), React.js, C/C++, HTML5 & Modern CSS, Tailwind CSS, RESTful APIs, Object-Oriented Programming (OOP).
-- **Deployment & Komputasi:** Android Deployment, Edge AI / On-Device TFLite Inference, Local Offline Processing, Git & GitHub, Google Colab, Kaggle.
+### Hard Skills & Tools
+- **Kompetensi Teknis:** Machine Learning, Computer Vision, Pengolahan & Eksplorasi Data, Evaluasi Model, Convolutional Neural Networks (CNN), k-Nearest Neighbors (k-NN), TensorFlow, OpenCV.
+- **Bahasa & Database:** Python, MySQL, JavaScript / React.js.
+- **IDE & Development Tools:** Antigravity, Google Colab, Jupyter Notebook, Git/GitHub.
+- **Platform & Tools Lainnya:** Kaggle, Roboflow, AWS AI Foundations, Azure ML Studio, Microsoft Office.
 
 ### Soft Skills
-- Problem Solving, Critical Thinking, Project Management, Leadership, Growth Mindset, Adaptability, Resilience, Collaborative Teamwork.
+- Pemecahan Masalah, Berpikir Kritis, Manajemen Proyek, Kepemimpinan, Kolaborasi Tim, Adaptabilitas.
 
 ---
 
 ## 📜 Sertifikasi & Kredensial Resmi
 
-1. **Magang & Studi Independen Bersertifikat (MSIB) — AI for Jobs**
-   - **Penerbit:** Orbit Future Academy & Kemendikbudristek (2024)
-   - **Verifikasi Online:** [tinyurl.com/mu4axv3w](https://tinyurl.com/mu4axv3w)
-   - **ID Sertifikat:** `MSIB-OFA/2024/AI4J-0824`
-2. **AI Project Cycle & Machine Learning Competency**
+1. **AWS Certified AI Practitioner (AIF-C01-English)**
+   - **Penerbit:** AWS Training & Certification (2026)
+   - **Verifikasi Online:** [bit.ly/4A7Qb83](https://bit.ly/4A7Qb83)
+2. **Machine Learning Pipelines with Azure ML Studio**
+   - **Penerbit:** Coursera (2026)
+   - **Verifikasi Online:** [bit.ly/3VFU6tI](https://bit.ly/3VFU6tI)
+3. **Magang & Studi Independen Bersertifikat (MSIB) — AI for Jobs**
    - **Penerbit:** Orbit Future Academy (2024)
-   - **Cakupan:** *Problem Scoping, Data Acquisition, Exploration, Modelling (CNN & k-NN), Evaluation*
-3. **Pencapaian Akademik S1 Teknik Informatika (IPK 3.51 / 4.00)**
-   - **Penerbit:** Universitas Muhammadiyah Jakarta (2022 – 2026)
-   - **Fokus Keilmuan:** *Artificial Intelligence & Software Engineering*
+   - **Verifikasi Online:** [bit.ly/4zWBX9R](https://bit.ly/4zWBX9R)
 
 ---
 

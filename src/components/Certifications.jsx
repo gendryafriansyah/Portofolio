@@ -4,9 +4,10 @@ import { useReveal } from '../hooks/useReveal'
 import CredentialModal from './CredentialModal'
 
 const categories = [
-  { id: 'all', label: 'All Credentials', count: 3 },
-  { id: 'ai_ml', label: 'AI & Machine Learning', count: 2 },
-  { id: 'academic', label: 'Academic & University', count: 1 },
+  { id: 'all', label: 'All Credentials', count: certifications.length },
+  { id: 'cloud_ai', label: 'AWS & Azure ML', count: certifications.filter(c => c.category === 'cloud_ai').length },
+  { id: 'ai_ml', label: 'MSIB AI & ML', count: certifications.filter(c => c.category === 'ai_ml').length },
+  { id: 'academic', label: 'Academic', count: certifications.filter(c => c.category === 'academic').length },
 ]
 
 function CredentialCard({ cert, index, onPreview }) {
@@ -134,7 +135,7 @@ export default function Certifications() {
         </div>
 
         {/* Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {filtered.map((cert, i) => (
             <CredentialCard
               key={cert.id}

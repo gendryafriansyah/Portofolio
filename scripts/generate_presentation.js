@@ -569,7 +569,7 @@ console.log('Script initialized. Generating slides...');
     rectRadius: 0.12
   });
 
-  slide.addText('PERAN: LEAD SOFTWARE ENGINEER', {
+  slide.addText('PERAN: PROJECT MANAGER', {
     x: 1.05, y: 1.7, w: 4.3, h: 0.22,
     fontSize: 8.5, fontFace: 'Consolas', color: COLORS.purple, bold: true
   });
@@ -779,65 +779,63 @@ console.log('Script initialized. Generating slides...');
 
   const pillars = [
     {
-      title: 'Machine Learning & Vision',
+      title: 'Kompetensi Teknis & AI',
       color: COLORS.emeraldLight,
       badge: 'CORE EXPERTISE',
       skills: [
-        'Artificial Intelligence',
+        'Machine Learning',
+        'Computer Vision',
         'Deep Learning (CNN)',
-        'Computer Vision (OpenCV)',
-        'TensorFlow & Keras',
+        'TensorFlow & OpenCV',
         'k-Nearest Neighbors (k-NN)',
-        'Scikit-Learn',
-        'AI Project Cycle Method',
-        'Feature Engineering & Normalization',
-        'Model Evaluation & Confusion Matrix'
+        'Pengolahan & Eksplorasi Data',
+        'Evaluasi Model',
+        'AI Project Cycle Method'
       ]
     },
     {
-      title: 'Software Engineering',
+      title: 'Bahasa, Database & IDE',
       color: COLORS.cyanLight,
-      badge: 'LANGUAGES & ARCHITECTURE',
+      badge: 'LANGUAGES & TOOLS',
       skills: [
         'Python 3',
-        'Java (Android Core)',
-        'JavaScript (ES6+)',
-        'React.js',
-        'C / C++',
-        'RESTful APIs & JSON Schema',
-        'Object-Oriented Programming (OOP)',
-        'State Management & Modular Code',
-        'Tailwind CSS & Modern UI'
+        'MySQL Database',
+        'Antigravity IDE',
+        'Google Colab',
+        'Jupyter Notebook',
+        'Git & GitHub',
+        'JavaScript & React.js',
+        'Android Integration'
       ]
     },
     {
-      title: 'Deployment & Edge Tools',
+      title: 'Platform & Cloud AI',
       color: COLORS.amber,
       badge: 'INFRASTRUCTURE & DEPLOY',
       skills: [
+        'AWS AI Practitioner (2026)',
+        'Azure ML Studio Pipelines',
+        'Kaggle Datasets & Notebooks',
+        'Roboflow Vision Platform',
         'Android Offline Deployment',
-        'Edge AI / TFLite FP16 Quant',
         'Zero-External DB Architecture',
-        'Git & GitHub Version Control',
-        'Google Colab GPU Instances',
-        'Kaggle Datasets & Kernels',
-        'Linux Terminal & Bash Commands',
-        'Vite & Modern Frontend Tooling'
+        'Microsoft Office Suite',
+        'Vercel Web Hosting'
       ]
     },
     {
-      title: 'Engineering Mindset',
+      title: 'Soft Skills',
       color: COLORS.purple,
       badge: 'LEADERSHIP & MINDSET',
       skills: [
-        'Analytical Problem Solving',
-        'Critical Thinking',
-        'Project Management Lifecycle',
-        'Collaborative Team Leadership',
-        'Growth Mindset & Curiosity',
-        'Adaptability in New Technologies',
-        'Resilience & Tenacity',
-        'Computational Logic Pedagogy'
+        'Pemecahan Masalah',
+        'Berpikir Kritis',
+        'Manajemen Proyek',
+        'Kepemimpinan',
+        'Kolaborasi Tim',
+        'Adaptabilitas',
+        'Problem Scoping & Scoping',
+        'Computational Pedagogy'
       ]
     }
   ];
@@ -901,31 +899,31 @@ console.log('Script initialized. Generating slides...');
 
   const credCards = [
     {
-      title: 'S1 Teknik Informatika',
-      org: 'Universitas Muhammadiyah Jakarta',
-      period: '2022 – 2026',
-      badge: 'IPK: 3.51 / 4.00',
+      title: 'AWS Certified AI Practitioner',
+      org: 'AWS Training & Certification',
+      period: '2026',
+      badge: 'AIF-C01-English • bit.ly/4A7Qb83',
       badgeColor: COLORS.amber,
-      image: path.join(rootDir, 'public', 'credentials', 'umj-degree.png'),
-      desc: 'Kurikulum sarjana berfokus pada AI, Machine Learning, Computer Vision, dan Rekayasa Perangkat Lunak. Menyelesaikan tugas akhir dan proyek tim dengan predikat Sangat Memuaskan.'
+      image: path.join(rootDir, 'public', 'credentials', 'aws-ai-practitioner.png'),
+      desc: 'Sertifikasi global AWS yang memvalidasi penguasaan Artificial Intelligence, Machine Learning, Generative AI, dan Responsible AI pada ekosistem AWS.'
+    },
+    {
+      title: 'ML Pipelines with Azure ML',
+      org: 'Coursera • Azure ML Studio',
+      period: '2026',
+      badge: 'Azure ML Studio • bit.ly/3VFU6tI',
+      badgeColor: COLORS.cyanLight,
+      image: path.join(rootDir, 'public', 'credentials', 'coursera-azure-ml.png'),
+      desc: 'Sertifikasi perancangan pipeline Machine Learning end-to-end dengan Microsoft Azure ML Studio untuk pelatihan dan evaluasi model otomatis.'
     },
     {
       title: 'Studi Independen (MSIB) AI',
-      org: 'Orbit Future Academy & Kemendikbud',
+      org: 'Orbit Future Academy',
       period: 'Sep – Des 2024',
-      badge: 'ID: MSIB-OFA/2024/AI4J-0824',
+      badge: 'MSIB AI for Jobs • bit.ly/4zWBX9R',
       badgeColor: COLORS.emeraldLight,
       image: path.join(rootDir, 'public', 'credentials', 'orbit-msib.png'),
-      desc: 'Program intensif resmi nasional yang berfokus pada perancangan, implementasi, dan tata kelola solusi berbasis AI menggunakan metode AI Project Cycle.'
-    },
-    {
-      title: 'AI Project Cycle Mastery',
-      org: 'Orbit Future Academy',
-      period: 'Tahun 2024',
-      badge: 'Capstone: Face Attendance',
-      badgeColor: COLORS.cyanLight,
-      image: path.join(rootDir, 'public', 'credentials', 'orbit-ai-cycle.png'),
-      desc: 'Sertifikasi keahlian siklus penuh AI dari Problem Scoping, Data Acquisition, Data Exploration, Modeling (CNN, k-NN), hingga validasi performa di dunia kerja.'
+      desc: 'Program intensif Studi Independen Bersertifikat (4 bulan) yang mencakup AI Project Cycle, Machine Learning, Computer Vision, dan Capstone Project.'
     }
   ];
 
@@ -1064,8 +1062,8 @@ console.log('Script initialized. Generating slides...');
     { label: 'EMAIL RESMI', val: 'gendryap@gmail.com', color: COLORS.textPrimary },
     { label: 'LINKEDIN', val: 'linkedin.com/in/mgendrya', color: COLORS.cyanLight },
     { label: 'GITHUB PROFILE', val: 'github.com/gendryafriansyah', color: COLORS.textPrimary },
-    { label: 'REPOSITORI PORTOFOLIO', val: 'github.com/gendryafriansyah/Portofolio', color: COLORS.emeraldLight },
-    { label: 'KONTAK / TELEPON', val: '+62 851-1167-1109', color: COLORS.textPrimary }
+    { label: 'LIVE PORTOFOLIO', val: 'portofolio-gendry.vercel.app', color: COLORS.emeraldLight },
+    { label: 'LOKASI & KONTAK', val: 'Jakarta • 0851-1167-1109', color: COLORS.textPrimary }
   ];
 
   let cY = 2.0;
@@ -1095,13 +1093,8 @@ console.log('Script initialized. Generating slides...');
   });
 }
 
-// Write the PPTX files
+// Write the PPTX file (private copy in root)
 const outputPath = path.join(rootDir, 'Portofolio_Mochammad_Gendry_Afriansyah.pptx');
-const publicOutputPath = path.join(rootDir, 'public', 'Portofolio_Mochammad_Gendry_Afriansyah.pptx');
 
 await pptx.writeFile({ fileName: outputPath });
 console.log('Saved main presentation to:', outputPath);
-
-// Also copy to public/ so the user can easily download or access it via web
-fs.copyFileSync(outputPath, publicOutputPath);
-console.log('Copied presentation to public folder:', publicOutputPath);
